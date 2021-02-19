@@ -1,6 +1,3 @@
-
-
-
 # MVP Feature List               
 
 ## 1. Hosting on Heroku
@@ -48,6 +45,8 @@
 - Host can set up a spot and edit it by title, description, price, location
 - Host can upload pictures of their spots
 
+
+- [Home](. home)
 
 
 
