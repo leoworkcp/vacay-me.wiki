@@ -2,7 +2,7 @@
 ***
 
 User-facing routes
-## **/login**
+## **/**
 Log In Page
 
 ## **/signup**
