@@ -6,7 +6,5 @@ Welcome to the Vacay-Me wiki!
 - [Frontend Routes](./frontend-routes)
 - [Database Schema](./database-schema)
 
-````
-[VacayMe](https://vacay-me.herokuapp.com/)
+## [VacayMe](https://vacay-me.herokuapp.com/)
 
-````
