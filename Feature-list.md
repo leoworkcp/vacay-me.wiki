@@ -1,4 +1,7 @@
-# MVP Feature List                 - [Home](./home)
+- [Home](./home)
+
+
+# MVP Feature List               
 
 ## 1. Hosting on Heroku
 
