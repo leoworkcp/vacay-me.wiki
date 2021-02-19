@@ -40,7 +40,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ## Signup
 
-#### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Comic Collection.
+#### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Vacay ME.
 
 ### Questions
 - Will the user enter a username and an email address to signup?
@@ -146,24 +146,24 @@ As a logged-in user, I want to access my Favorite spots list.
     - Then that spot will be added
 
 
-## Read Status
-As a logged-in user, I want to be able to update my read status of a book so that I can keep track of the books I want to read and have read. 
+## Spots Search
+As a user, I want to be able to search spots so that I can keep track of the spots I want to book and want to book. 
 ### Questions
 - How will this function be performed?
-    - Through AJAX 
-- What will the different statuses be? 
-    - Read, Want to Read, Currently Reading, and null/no click 
-- How will the read status be related to the comic-shelves? 
-    - These statuses will be made into shelves and books can be added to multiple shelves
+    - Through AJAX/Javascript fetch request 
+- What will the different search filters? 
+    - Location, Availability, Price, and Google Maps on search 
+- How will the Spots Search be related to the user status booking? 
+    - These statuses will be made into the user booking page and cannot be added by multiple users at the same date
 
 ### Acceptance Criteria
 - Given that, I'm a logged-out user and
     - When I'm on the / route
-    - Then there will be an option to change the status of a book
-- When I change the status of a book, 
+    - Then there won't be an option to change the status of a booking
+- When I change the status of a booking, 
     - Then that change will be stored in the database 
-- When I add a book to another shelf outside of the read statuses 
-    - Then my book will be kept on both shelves 
+- When I add a spot already book to my favorite spots  
+    - Then my spot will be kept on both favorites spots and bookings
 
 
 ## Reviews
