@@ -46,7 +46,10 @@
 - Host can upload pictures of their spots
 
 
-- [Home](. home)
+
+***
+
+[Home](./home)
 
 
 
