@@ -192,7 +192,7 @@ As a logged-in user, I will be able to post a review on any spot visited and hav
 
 ***
 
-[Home](./home)     -     [User Stories](./user-stories)        -      [Frontend Routes](./frontend-routes)     -     [Database Schema](./database-schema)
+[Home](./home)     -     [Feature List](./feature-list)        -      [Frontend Routes](./frontend-routes)     -     [Database Schema](./database-schema)
 
 
 
