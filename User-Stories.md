@@ -7,7 +7,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 - Will the user enter a username or an email address to login?
     - User will login via email and password
 - What routes should we use for login?
-    - User will login via /login route
+    - User will login via / route
 - Where should the user be redirected after login?
     - User will be redirected to the /homepage
 - Will we allow OAuth authentication via a third party?
@@ -23,8 +23,8 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ### Acceptance Criteria
 1. Given that I'm a logged-out user and
-    - When I'm on the /login route
-    - Then there will be a login form with an email and password field and a "Login" button to submit the form.
+    - When I'm on any route
+    - Then there will be a login button that will pop up the form with an email and password field and a "Login" button to submit the form.
 2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
     - Then at the top of the form, I will see a red message Invalid Login :( please try again.
 3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
@@ -36,7 +36,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
     - Then I will still be logged in
 6. Given that I am a logged-out user
     - When I try to navigate to the homepage at the / route
-    - Then I will be redirected to the /login route
+    - Then I will be redirected to the / route
 
 ## Signup
 
